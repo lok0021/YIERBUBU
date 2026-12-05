@@ -1,5 +1,3 @@
-.github/workflows/release-macos.yml
-
 name: Build YIERBUBU for macOS
 
 on:
